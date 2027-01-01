@@ -1,0 +1,76 @@
+:root {
+  /* Palette: Crisp White + Ice Blue + Electric Cobalt + Subtle Cyber Lime */
+  --bg-void: #f3f7ff;
+  --bg-base: #eef4ff;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.9);
+  --bg-glass-strong: rgba(255, 255, 255, 0.96);
+  --bg-card-hover: #f8fbff;
+  --bg-input: #f8fbff;
+  --bg-white-chip: #eaf2ff;
+
+  /* Sharp high-contrast slate/navy ink typography */
+  --text-pure: #0b1936;
+  --text-primary: #15284c;
+  --text-secondary: #415a85;
+  --text-muted: #647da6;
+  --text-inverse: #ffffff;
+
+  /* Electric cobalt & sky-cyan accents */
+  --blue-700: #1e40af;
+  --blue-600: #1d4ed8;
+  --blue-500: #2563eb;
+  --blue-400: #3b82f6;
+  --blue-300: #60a5fa;
+  --cyan-500: #0284c7;
+  --cyan-400: #0ea5e9;
+  --cyan-300: #38bdf8;
+  --ice-white: #e0edff;
+
+  /* High-contrast status colors tuned for light white surfaces */
+  --lime-500: #4d7c0f;
+  --lime-400: #65a30d;
+  --lime-bright: #a3e635;
+  --lime-bg: #f1fce0;
+  --lime-border: #bef264;
+
+  --amber-500: #b45309;
+  --amber-400: #d97706;
+  --amber-bg: #fff7e6;
+  --amber-border: #fcd34d;
+
+  --red-500: #b91c1c;
+  --red-400: #dc2626;
+  --red-bg: #fef2f2;
+  --red-border: #fca5a5;
+
+  /* Crisp blueprint borders & airy SaaS shadows */
+  --border-subtle: rgba(37, 99, 235, 0.11);
+  --border-default: rgba(37, 99, 235, 0.2);
+  --border-strong: rgba(29, 78, 216, 0.45);
+  --border-white: rgba(255, 255, 255, 0.65);
+
+  --shadow-card: 0 12px 32px -16px rgba(15, 39, 92, 0.16), 0 1px 2px rgba(15, 39, 92, 0.05);
+  --shadow-card-hover: 0 20px 40px -18px rgba(29, 78, 216, 0.2), 0 2px 6px rgba(15, 39, 92, 0.06);
+  --shadow-glow-blue: 0 12px 28px -10px rgba(37, 99, 235, 0.45);
+  --shadow-glow-cyan: 0 10px 26px -12px rgba(2, 132, 199, 0.35);
+
+  /* Typography */
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & radius */
+  --sidebar-width: 268px;
+  --topbar-height: 74px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+}

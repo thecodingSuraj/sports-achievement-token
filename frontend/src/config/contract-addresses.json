@@ -1,0 +1,27 @@
+{
+  "contractName": "SportsAchievementToken",
+  "tokenName": "Sports Achievement Token",
+  "symbol": "SAT",
+  "decimals": 18,
+  "initialSupply": "1000000",
+  "networks": {
+    "31337": {
+      "name": "Hardhat Local",
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "treasury": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "deploymentTxHash": "0xc6e3e5331d7edec506580a47dcf48381f6a4e81775d84b4c60cca8c96aa8052a",
+      "blockNumber": 1,
+      "gasUsed": "559143",
+      "gasEstimate": "559143",
+      "deployedAt": "2027-01-01T04:31:36.833Z"
+    },
+    "11155111": {
+      "name": "Ethereum Sepolia",
+      "address": "",
+      "treasury": "",
+      "deploymentTxHash": "",
+      "blockNumber": null,
+      "deployedAt": ""
+    }
+  }
+}

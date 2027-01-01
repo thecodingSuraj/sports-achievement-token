@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Hardhat build outputs
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Vite build outputs
+dist/
+frontend/dist/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Local test evidence / scratch
+coverage/
+coverage.json
+gas-report.txt
+*.swp
+
+# Local assignment brief document (kept out of public repository)
+CSC_T_Sports_Achievement_Token.docx
